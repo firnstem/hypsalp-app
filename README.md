@@ -23,7 +23,7 @@ The app's source code is **not** included: HypsAlp is proprietary software.
 
 HypsAlp does not collect any data. There is no account, no advertising, no analytics, no tracking, no third-party SDK and no server. The app uses only Apple frameworks and makes no network calls of its own. Terrain packs are downloaded by iOS from Apple's servers, in the same way as the app itself: the Alps pack automatically when the app is installed or updated, every other region only when you choose to download it. Nothing about you, your location or your measurements is sent with these downloads, and the developer receives no personal data. Everything you record or save stays on your iPhone, and data leaves the device only when you explicitly export or share it. The App Store privacy label is **"Data Not Collected"**.
 
-The full policy, including your rights under the GDPR, is on the [web page](https://synaptrek.github.io/hypsalp-app/#privacy) and in the app.
+The full policy, including your rights under the GDPR, is on the [web page](https://hypsalp.firnstem.dev/#privacy) and in the app.
 
 ## Points dataset (ODbL)
 
@@ -119,7 +119,7 @@ The map of the regions in the app uses coastlines from **Natural Earth** (public
 
 ## Support
 
-Found a problem, or have an idea? Write to **hypsalp [at] tuta [dot] io**, or use **Settings ▸ Send Feedback** inside the app, which opens a pre-filled email in your Mail app that you review and send yourself.
+Found a problem, or have an idea? Write to **hypsalp [at] firnstem [dot] dev**, or use **Settings ▸ Send Feedback** inside the app, which opens a pre-filled email in your Mail app that you review and send yourself.
 
 Please don't include other people's personal information in your message.
 
