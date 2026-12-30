@@ -122,7 +122,7 @@
   <section id="support">
     <h2>Support</h2>
     <p>Found a problem, or have an idea for HypsAlp? Write to
-      <a class="email" href="#contact">hypsalp [at] tuta [dot] io</a>.</p>
+      <a class="email" href="#contact">hypsalp [at] firnstem [dot] dev</a>.</p>
     <p>The quickest way is from inside the app: <strong>Settings ▸ Support ▸ Send Feedback</strong>.
       This opens a pre-filled email in your mail app containing only the app's name and version.
       You review the message and send it yourself. Nothing is sent automatically.</p>
@@ -145,7 +145,7 @@
         receives nothing from you unless you choose to write an email.</dd>
 
       <dt>Terrain data downloads</dt>
-      <dd>The app's terrain data (elevation, tree cover and points of interest) comes in regional packs
+      <dd>The app's terrain data (elevation, tree cover, glaciers and points of interest) comes in regional packs
         that iOS downloads from Apple's servers, in the same way as the app itself: the Alps pack
         automatically when the app is installed or updated, every other region only when you choose to
         download it, in Settings ▸ Altimeter ▸ Terrain Data. Packs you already have are kept up to date
@@ -175,7 +175,9 @@
         track, an optional note), and your marker types. A marker dropped outside a recording, or during
         a night, becomes a saved place. Measurements and alerts (slope and height measurements, snow
         profiles and the weather alerts that fired, with their time, values, notes and position where
-        available). The last hour of altitude and the pressure-trend history. The altimeter calibration,
+        available). The notifications HypsAlp sent in the last 7 days, with their title, text and time,
+        so you can read them again from Here or Settings (reminders that a recording is still paused
+        are not kept). The last hour of altitude and the pressure-trend history. The altimeter calibration,
         the sea-level pressure it learned, the air temperature you entered and the calibrations of the
         experimental acoustic and wind tools. Your external sensors (see below). Your settings (units,
         which tools are shown).</dd>
@@ -230,11 +232,11 @@
 
       <dt>How long data is kept</dt>
       <dd>Your data is kept until you delete it. Only the last hour of altitude and the pressure-trend
-        history expire on their own as they age.</dd>
+        history expire on their own as they age, and the notification history after 7 days.</dd>
 
       <dt>Deleting data</dt>
       <dd>Settings ▸ Manage Data deletes by category and shows what each category holds before you
-        confirm. Erase All Data removes everything you created, offering to write a backup file first,
+        confirm. The notification history can also be cleared from its own page. Erase All Data removes everything you created, offering to write a backup file first,
         and deletes the list of external sensors and what the iPhone keeps for your Apple Watch too.
         A paired Apple Watch keeps the last state it received until a new one arrives or you delete the
         watch app. The terrain packs are public map data, so Erase All Data leaves them. Settings ▸
@@ -296,14 +298,14 @@
         long as needed to handle your request, and no longer than 12 months, unless the law requires
         otherwise. They are not shared with anyone or used for any other purpose. You can ask for them to
         be deleted at any time by writing to
-        <a class="email" href="#contact">hypsalp [at] tuta [dot] io</a>.</dd>
+        <a class="email" href="#contact">hypsalp [at] firnstem [dot] dev</a>.</dd>
 
       <dt>Your rights</dt>
       <dd>The only personal data the developer may hold is the emails you send. Depending on where you
         live, you may have the right to access, correct or delete that data, to object to its processing,
         and to lodge a complaint with your data-protection authority. In the EU/EEA these rights come from
         the GDPR. In Italy the authority is the Garante per la protezione dei dati personali. To exercise
-        any right, write to <a class="email" href="#contact">hypsalp [at] tuta [dot] io</a>.</dd>
+        any right, write to <a class="email" href="#contact">hypsalp [at] firnstem [dot] dev</a>.</dd>
 
       <dt>Children</dt>
       <dd>HypsAlp is not directed at children, and it collects no data from anyone.</dd>
@@ -314,13 +316,17 @@
         tree cover derived from ESA WorldCover 10 m 2021 v200 (CC BY 4.0, © ESA WorldCover project 2021 /
         Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, changed
         from the original: the “Tree cover” class was resampled to the terrain grid as a percentage of
-        each cell), and surveyed points from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0). The
+        each cell), glacier outlines
+        from the Randolph Glacier Inventory 7.0 (CC BY 4.0, RGI 7.0 Consortium, 2023, NSIDC,
+        <a href="https://doi.org/10.5067/f6jmovy5navz">doi:10.5067/f6jmovy5navz</a>, changed from the
+        original: the outlines were converted to the terrain grid, marking cells at least half inside a
+        glacier), and surveyed points from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0). The
         map of the regions uses coastlines from Natural Earth (public domain). The app itself bundles
         NOAA's World Magnetic Model WMM2025 (public domain). The dataset of summits, saddles, passes,
         huts and bivouacs is a Derivative Database of OpenStreetMap data, released under the
         <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0 (ODbL)</a>
         and available, in the same version that is in the terrain packs, at
-        <a href="https://github.com/synaptrek/hypsalp-app/tree/main/points_dataset_ODbL">github.com/synaptrek/hypsalp-app</a>.
+        <a href="https://github.com/firnstem/hypsalp-app/tree/main/points_dataset_ODbL">github.com/firnstem/hypsalp-app</a>.
         The full attributions are in Settings ▸ Data &amp; Licenses.</dd>
 
       <dt>This website</dt>
@@ -335,7 +341,7 @@
       <dt id="contact">Contact</dt>
       <dd>HypsAlp is developed by the individual listed as the seller on the App Store, based in Italy.
         For any privacy question, write to
-        <a class="email" href="#contact">hypsalp [at] tuta [dot] io</a>.</dd>
+        <a class="email" href="#contact">hypsalp [at] firnstem [dot] dev</a>.</dd>
     </dl>
   </section>
 
@@ -436,7 +442,7 @@
   </section>
 
   <footer>
-    <p>Last updated: December 13, 2026</p>
+    <p>Last updated: December 30, 2026</p>
     <p>© 2026 the developer of HypsAlp. All rights reserved.</p>
   </footer>
 
@@ -446,7 +452,7 @@
   // Support address is assembled here.
   (function () {
     var user = "hypsalp";
-    var domain = ["tuta", "io"].join(".");
+    var domain = ["firnstem", "dev"].join(".");
     var address = user + "@" + domain;
     var links = document.querySelectorAll("a.email");
     for (var i = 0; i < links.length; i++) {
