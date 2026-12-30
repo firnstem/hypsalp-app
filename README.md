@@ -13,7 +13,7 @@ HypsAlp (capital H, capital A, pronounced "ipsalp" - from *hýpsos*, Greek for "
 
 | Item | Content |
 |---|---|
-| `index.html` | Support, Privacy Policy and Terms of Use, published with GitHub Pages at **[https://hypsalp.firnstem.dev/](https://hypsalp.firnstem.dev/)**. This is the Privacy Policy URL used on the App Store and in the app. |
+| `index.html` | Support, Privacy Policy and Terms of Use, published with GitHub Pages at **[https://hypsalp.firnstem.dev/](https://hypsalp.firnstem.dev/)**. |
 | `points_dataset_ODbL/points.json.gz` | The dataset of summits, saddles, passes, huts and bivouacs contained in the app's terrain packs, released under the **ODbL 1.0**. |
 | `README.md` | This file. |
 
